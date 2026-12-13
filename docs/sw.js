@@ -1,5 +1,5 @@
 // Offline app shell cache. Bump happens automatically via build hash.
-const CACHE = "fio-e-agulha-d11667dce9ce";
+const CACHE = "fio-e-agulha-dc01e4ebfc42";
 const SHELL = [
   "./",
   "./index.html",
