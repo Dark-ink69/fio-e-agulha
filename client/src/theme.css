@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0b0e17;
+  --surface: #161c2e;
+  --text: #ece5d3;
+  --dim: #9aa3bd;
+  --border: #2c3550;
+  --accent: #c62f45;
+  --on-accent: #ffffff;
+  --gold: #e8c476;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+html,
+body {
+  background: #0b0e17;
+  overscroll-behavior: none;
+}
+
+.font-display {
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.game-root {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.touch-btn {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 2px solid rgba(236, 229, 211, 0.35);
+  /* sem backdrop-filter: blur sobre o canvas animado trava GPU fraca */
+  background: rgba(11, 14, 23, 0.58);
+  color: #ece5d3;
+  font-weight: 700;
+  line-height: 1;
+}
+.touch-btn:active,
+.touch-btn[data-active="true"] {
+  background: rgba(198, 47, 69, 0.55);
+  border-color: rgba(236, 229, 211, 0.85);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.anim-fade-up {
+  animation: fadeUp 0.55s ease both;
+}
+
+@keyframes areaBanner {
+  0% {
+    opacity: 0;
+    letter-spacing: 0.55em;
+  }
+  18% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    letter-spacing: 0.34em;
+  }
+}
+.anim-area {
+  animation: areaBanner 3.4s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-up,
+  .anim-area {
+    animation-duration: 0.01s;
+  }
+}

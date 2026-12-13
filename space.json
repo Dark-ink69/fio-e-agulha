@@ -1,0 +1,8 @@
+{
+  "description": "Um jogo de plataforma e exploração 2D desenhado à mão, com uma heroína tecelã, agulha, fio de seda e um reino de insetos em ruínas.",
+  "entry": "client/dist/index.html",
+  "name": "Fio e Agulha",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fio-e-agulha"
+}
